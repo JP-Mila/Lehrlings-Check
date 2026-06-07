@@ -1,17 +1,17 @@
 "use strict";
 
-var CACHE_VERSION = "v2026-06-07-1";
+var CACHE_VERSION = "v2026-06-07-2";
 var CACHE_NAME = "lehrlings-check-" + CACHE_VERSION;
 var APP_SHELL_FILES = [
   "./",
-  "./index.html",
-  "./manifest.json",
-  "./css/styles.css",
-  "./config/check-config.js",
-  "./js/app.js",
-  "./assets/logo.png",
-  "./assets/icon-192.png",
-  "./assets/icon-512.png",
+  "index.html",
+  "manifest.json",
+  "styles.css",
+  "check-config.js",
+  "app.js",
+  "logo.png",
+  "icon-192.png",
+  "icon-512.png",
 ];
 
 self.addEventListener("install", function (event) {
@@ -75,14 +75,14 @@ self.addEventListener("fetch", function (event) {
 });
 
 function getCachedAppShell() {
-  return caches.match("./index.html").then(function (cachedResponse) {
+  return caches.match("index.html").then(function (cachedResponse) {
     if (cachedResponse) {
       return cachedResponse;
     }
 
-    return fetch("./index.html").then(function (response) {
+    return fetch("index.html").then(function (response) {
       return caches.open(CACHE_NAME).then(function (cache) {
-        cache.put("./index.html", response.clone());
+        cache.put("index.html", response.clone());
         return response;
       });
     });
