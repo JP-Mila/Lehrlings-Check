@@ -1,0 +1,26 @@
+{
+  "name": "Lehrlings-Check",
+  "short_name": "Lehrlings-Check",
+  "description": "Interaktiver Lehrlings-Check zur Selbsteinschätzung von Wissen rund um Rechte in der Lehre.",
+  "lang": "de-AT",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#d9001b",
+  "theme_color": "#d9001b",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
